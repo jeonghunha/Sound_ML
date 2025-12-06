@@ -1,9 +1,0 @@
-styro_6: 100%
-styro_12: 83%
-styro_18: 92%
-styro_2: 91%
-wood1: 69%
-wood2: 73%
-styro_6+wood1: 80%
-styro_12+wood1: 80%
-styro_18+wood1: 77%
